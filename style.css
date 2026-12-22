@@ -1,6 +1,6 @@
 body {
     font-family: Arial, sans-serif;
-    background: #eef2f7;
+    background: #dbeafe;
     display: flex;
     justify-content: center;
     padding: 40px 16px;
@@ -22,7 +22,7 @@ input, button {
 }
 
 button {
-    background: #2563eb;
+    background: #7c3aed;
     color: white;
     border: none;
     cursor: pointer;
